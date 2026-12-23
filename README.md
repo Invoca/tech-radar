@@ -74,11 +74,13 @@ radar_visualization({
 
 ## Local Development
 
-1. install dependencies with yarn (or npm):
+1. install dependencies from the lockfile with yarn (or `npm ci`):
 
 ```
-yarn 
+yarn install --frozen-lockfile
 ```
+
+Dependency install scripts are turned off in `.yarnrc` and `.npmrc`.
 
 2. start local dev server:
 
